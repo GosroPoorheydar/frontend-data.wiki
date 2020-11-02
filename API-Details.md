@@ -7,9 +7,9 @@
 
   #### Required data from this API:
  
-  AreaManagerID : _Identifying code of an owner/manager or parking-facilitator._
-
   AreaID - _Identifying code of a parking area or facility._
+
+  AreaManagerID : _Identifying code of an owner/manager or parking-facilitator._
 
   Capacity - _The amount of parking spots in a parking area or facility._
 
@@ -19,12 +19,16 @@
   API link: _https://opendata.rdw.nl/resource/t5pc-eb34.json_
 
   #### Required data from this API:
- 
+
    AreaDesc : _Name of area._
  
-   UsageID : _Description of the area._
- 
+   AreaID - _Identifying code of a parking area or facility._   
+
+   AreaManagerID : _Identifying code of an owner/manager or parking-facilitator._
+
    Location : _Location in Longitude/Latitude_
+   
+   UsageID : _Description of the area._
 
 ## Fare Calculations
 
@@ -32,11 +36,11 @@
 
   ### Required data from this API:
 
- AreaManagerID : _Identifying code of an owner/manager or parking-facilitator._
+  AreaManagerID : _Identifying code of an owner/manager or parking-facilitator._
 
- FareCalculationCode : _Code of a certain price calculation._
+  FareCalculationCode : _Code of a certain price calculation._
  
- FareCalculationDesc : _The description of a certain price calculation._
+  FareCalculationDesc : _The description of a certain price calculation._
 
 
   
