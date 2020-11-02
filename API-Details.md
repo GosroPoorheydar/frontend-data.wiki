@@ -1,6 +1,6 @@
 # API Details
 
-### In this file i will document all API data that i think i require to achieve my goals.
+### In this file i will document all API data that i require to achieve my goals.
 
 ## Specifications Parking area
 
@@ -8,7 +8,7 @@
 
   ### Required data from this API:
  
-  AreaManagerID - _Identifying code of a parking manager or exploiter ._
+  AreaManagerID : _Identifying code of an owner/manager or parking-facilitator._
 
   AreaID - _Identifying code of a parking area or facility._
 
@@ -19,9 +19,27 @@
 
   API link: _https://opendata.rdw.nl/resource/t5pc-eb34.json_
 
+  ### Required data from this API:
+ 
+   AreaDesc : _Name of area._
+ 
+   UsageID : _Description of the area._
+ 
+   Location : _Location in Longitude/Latitude_
 
 ## Fare Calculations
 
   API link: _https://opendata.rdw.nl/resource/nfzq-8g7y.json_ 
+
+  ### Required data from this API:
+
+ AreaManagerID : _Identifying code of an owner/manager or parking-facilitator._
+
+ FareCalculationCode : _Code of a certain price calculation._
+ 
+ FareCalculationDesc : _The description of a certain price calculation._
+
+
+  
   
   
