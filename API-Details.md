@@ -1,4 +1,3 @@
-# API Details
 
 ### In this file i will document all API data that i require to achieve my goals.
 
