@@ -1,0 +1,1 @@
+Here i will compile my findings of the daily goings on.
