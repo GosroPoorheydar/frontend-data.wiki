@@ -14,6 +14,8 @@ Detecting and correcting (or removing) corrupt or inaccurate records from a reco
 
 Converting data from one format or structure in another format
 
-**Pull all your constants**: establish global variables.
+- **Pull all your constants**: establish global variables.
 
-**Don't repeat yourself:** Send an area that gets your value well.
+- **Don't repeat yourself:** Send an area that gets your value well.
+
+- let the data and 
