@@ -4,4 +4,4 @@ On the advice of one my teachers i went about sketching simple data visualisatio
 
 ![alt text](https://github.com/GosroPoorheydar/frontend-data/blob/main/Frontend-Data%20Screenshots/20201102_112830.jpg)
 
-![](./pic/pic1_50.png =100x20)
+![](https://github.com/GosroPoorheydar/frontend-data/blob/main/Frontend-Data%20Screenshots/20201103_104053.jpg =100x20)
