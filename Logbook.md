@@ -8,4 +8,6 @@ Unfortunately i was not able to attend the final lecture of the day, for i was o
 
 ### Tuesday november 3rd:
 
-We started with a simple and brief meeting to discuss what the day would look like and then i started working on  getting my documentation just right. **My knowledge of code is lacking, but that is no excuse to not provide excellent documentation.**
+We started with a simple and brief meeting to discuss what the day would look like and then i started working on  getting my documentation just right. **My knowledge of code is lacking, but that is no excuse to not provide excellent documentation.** After that i figured i would continue **trying to load in and clean the RDW Data**, however i found i was still lacking in the neccesary skils, so i went back to **FreeCodeCamp** and completed the Basic Data Structures course so i could atleast get comfortable with manipulating objects and arrays. 
+
+Then we had a lecture from an old student Rijk van Zanten who operates out of New york City. He explained how you could **combine data API's so as to prepare it for datavisualisation.** He also discussed with the teachers about handling issues and request so as to not destroy your bitrate. I found the lecture hard to follow due to my lack of experience, but it was nice to see that it a solution doesn't have to be too complex. I then finally started working with D3 by follow the guides provided by **Curran Kelleher.** 
