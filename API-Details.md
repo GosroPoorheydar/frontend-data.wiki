@@ -3,6 +3,8 @@
 
 ## Specifications Parking area
 
+**Specifications belonging to a parking area or garage, like the amount of parking spots and electric charging poles.**
+
   API link: _https://opendata.rdw.nl/resource/b3us-f26s.json_ 
 
   #### Required data from this API:
@@ -15,6 +17,8 @@
 
 
 ## Geo Parking Garages
+
+**Geographical data chart containing the locations of parking garages**
 
   API link: _https://opendata.rdw.nl/resource/t5pc-eb34.json_
 
@@ -31,6 +35,8 @@
    UsageID : _Description of the area._
 
 ## Fare Calculations
+
+**The fare calculations with which the price of a parking privilege is decided.**  **Every parking owner can decide their own fare**  
 
   API link: _https://opendata.rdw.nl/resource/nfzq-8g7y.json_ 
 
