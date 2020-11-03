@@ -1,0 +1,1 @@
+#### In this file i will document all notes i collect during the lectures of week 3 and 4 of the tech-track.
